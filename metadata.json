@@ -1,0 +1,6 @@
+{
+  "name": "CRAZY LIFE",
+  "description": "Funny, realistic 3D open-world online multiplayer life simulator with real WebSocket networking, vehicles, jobs, physics, smartphone, and Uzbek/English support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
